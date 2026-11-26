@@ -1,3 +1,5 @@
+> Latest build data (26 Nov 2026): [Wiki snapshot](Raw/Snapshots/2026-11-26/build-data.json) · [Patch notes, build 20261126-072042](Structured_Data/patch-2026-11-26.json). Earlier detail captures retain their own dates.
+
 > Latest farming/build reference refresh: [2026-11-18 report](Progress/2026-11-18-farming.md). Read this before older coverage summaries below.
 
 ## Latest Wiki refresh · 2026-11-16
